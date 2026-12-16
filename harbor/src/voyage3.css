@@ -1,0 +1,27 @@
+#salt #whTravel .cast3 {display:flex;align-items:center;justify-content:flex-end;gap:3px;max-width:92vw;flex-wrap:wrap;filter:drop-shadow(0 1px 3px #071b23)}
+#salt #whTravel .cast3 .quay3 {display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;min-width:46px;padding:5px 7px;border:0;background:none;color:#e6f0e8;transform:none;font:600 clamp(14px,1.42vw,19px) WharfText;text-shadow:0 1px 4px #061622}
+#salt #whTravel .quay3:is(:hover,:focus-visible) {color:#ffdb92;transform:translateY(-2px)}
+#salt #whTravel .cast3 svg {width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+#salt #whTravel .cast3 button[data-salt="sea3-plan"] {color:#f6d492}
+#salt #whTravel .cast3.seaMenu {flex-direction:column;align-items:flex-end;gap:0;position:relative;isolation:isolate}
+#salt #whTravel .cast3.seaMenu:before {position:absolute;content:'';inset:-68px -8vw -82px -99px;z-index:-1;background:radial-gradient(ellipse at 67% 65%,#071823bb,#0a253066 38%,transparent 68%);pointer-events:none}
+#salt #whTravel .seaWaiting {color:#fff9cc;animation:shipping3 2.6s ease-in-out infinite;pointer-events:none}
+@keyframes shipping3 {50% {transform:translateY(-3px) rotate(-4deg);opacity:.68}}
+#salt:not(.holding):not(.boarding):not(.spy):has(#whSaid:not(:empty)) #whTravel:has(.cast3){display:block}
+#salt:has(#whTravel .cast3) #whSaid{bottom:15%}
+@media (max-height:430px){#salt #whTravel .cast3 .quay3{min-height:41px}}
+@media (prefers-reduced-motion:reduce){#salt #whTravel .seaWaiting{animation:none}}
+/* A pier that's close enough to land at gets an anchor. The same-sized
+   helm and sight controls remain reachable with the other thumb. */
+#salt #whTravel .cast3 button[data-glyph="anchor"] {color:#ffda93}
+#salt #whTravel .cast3 button[data-salt="sea3-bow"] svg {width:23px;height:23px}
+#salt #whTravel .cast3.seaMenu {padding:4px 6px 4px 22px;scrollbar-width:thin}
+#salt #whTravel .cast3.seaMenu button {flex-shrink:0;text-shadow:0 1px 3px #00121b,0 0 7px #061622}
+@media(max-height:410px){
+ #salt #whTravel .cast3.seaMenu{display:grid;grid-template-columns:auto auto;align-items:center;justify-items:end;gap:2px 10px}
+ #salt #whTravel .cast3.seaMenu button:last-child{grid-column:2}
+}
+#salt #whTravel .cast3.seaMenu button:not(:last-child) svg {width:23px;height:23px;color:#bee8d9}
+#salt #whTravel .cast3.seaMenu button[data-glyph="indigo"] svg {color:#badbef}
+#salt #whTravel .cast3.seaMenu button[data-glyph="light"] svg {color:#f6d492}
+#salt #whTravel .cast3.seaMenu button[data-glyph="gardens"] svg {color:#aece94}

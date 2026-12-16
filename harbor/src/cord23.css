@@ -1,0 +1,22 @@
+#salt #whPage.cord23:not([hidden]){display:block;position:absolute;inset:0;padding:0;overflow:hidden;background:none;color:#e8f4e7;user-select:none;touch-action:none;backdrop-filter:none}
+#salt .cord23 .cordScene{position:absolute;inset:0;touch-action:none;overflow:hidden;background:linear-gradient(0deg,#07192877,transparent 20%)}
+#salt .cord23 .cordScene button{display:flex;position:absolute;align-items:center;justify-content:center;padding:0;min-width:44px;min-height:44px;color:#eef8df;border:0;border-radius:50%;background:transparent;box-shadow:none;translate:-50% -50%;touch-action:none;filter:drop-shadow(0 1px 2px #0b1728) drop-shadow(0 0 1px #051423);font:32px/1 Voice;cursor:pointer}
+#salt .cord23 .cordScene button[hidden]{display:none}
+#salt .cord23 .cordScene button:before{content:none}
+#salt .cord23 .cordScene svg{width:clamp(22px,4.5vh,34px);height:auto}
+#salt .cord23 .cordScene button:is(:focus-visible,:hover,.hooked){outline:none;color:#ffe595}
+#salt .cord23 .cordScene button:focus-visible:after{content:'';position:absolute;inset:3px;border:2px solid currentColor;border-radius:50%}
+#salt .cord23 .cordScene [data-cord=eye]{cursor:grab;z-index:1}
+#salt .cord23 .cordScene [data-cord=eye]:active{cursor:grabbing}
+#salt .cord23 .cordScene [data-cord=eye] svg{transform:translate(26%,68%) rotate(-21deg)}
+#salt .cord23 .cordScene :is([data-cord=left],[data-cord=right]) svg{opacity:.68;transform:translateY(85%)}
+#salt .cord23 .cordScene [data-cord=right] svg{scale:-1 1}
+#salt .cord23 .cordScene [data-cord=teach]{font-size:clamp(19px,3.25vh,26px);left:50%;bottom:10%;translate:-50% 0;gap:10px;white-space:nowrap;border-radius:0;padding-inline:10px}
+#salt .cord23 .cordScene button[data-cord=help]{left:max(6%,36px);top:max(8%,36px)}
+#salt .cord23 .cordScene button[data-cord=close]{right:max(6%,36px);top:max(8%,36px);translate:50% -50%}
+#salt .cord23 .cordScene span{position:absolute;bottom:4%;left:50%;translate:-50% 0;width:min(94vw,660px);font:clamp(16px,3.35vh,23px)/1.2 Voice;text-align:center;pointer-events:none;text-shadow:0 1px 3px #0b1620,0 0 6px #07172a}
+#salt .cord23 .cordScene.lifting [data-cord=eye] svg{opacity:.4}
+#salt .cord23 .cordScene [data-cord]:is(:hover,:focus-visible) svg{opacity:1}
+#salt .cord23 .cordScene :is([data-cord=up],[data-cord=down]) svg{width:clamp(32px,6.6vh,55px)}
+#salt .cord23 .cordScene .hooked svg{scale:1.25}
+#salt:has(.cord23:not([hidden])) :is(#whTown,#whNav,#whTravel){visibility:hidden}

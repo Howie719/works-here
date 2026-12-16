@@ -1,0 +1,8 @@
+@font-face{font-family:Pier;src:url(@@fonts/salt-pier-cut.ttf@@);font-display:swap}
+@font-face{font-family:Voice;src:url(@@harbor/type/voice.ttf@@);font-weight:100 900;font-display:swap}
+@font-face{font-family:WharfText;src:url(@@harbor/type/wharf-500.ttf@@);font-weight:100 600;font-display:swap}
+@font-face{font-family:WharfText;src:url(@@harbor/type/wharf-700.ttf@@);font-weight:601 900;font-display:swap}
+@font-face{font-family:WharfMono;src:url(@@harbor/type/wharf-mono-400.ttf@@);font-weight:100 500;font-display:swap}
+@font-face{font-family:WharfMono;src:url(@@harbor/type/wharf-mono-600.ttf@@);font-weight:501 900;font-display:swap}
+@font-face{font-family:ShoreSerif;src:url(@@harbor/type/ShoreSerif.woff@@) format('woff');font-weight:100 900;font-display:swap;unicode-range:U+3400-9FFF}
+@font-face{font-family:ShoreSans;src:url(@@harbor/type/ShoreSans.woff@@) format('woff');font-weight:100 900;font-display:swap;unicode-range:U+3400-9FFF}

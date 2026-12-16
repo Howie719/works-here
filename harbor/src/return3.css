@@ -1,0 +1,21 @@
+#whActivity .whReturn3 {
+ position:absolute;inset:0;overflow:hidden;isolation:isolate;user-select:none;touch-action:none;
+ color:#fbf2ce;background:#203347;
+}
+.whReturn3 canvas {position:absolute;inset:0;width:100%;height:100%;display:block;outline:none;touch-action:none;cursor:grab}
+.whReturn3 canvas:active {cursor:grabbing}
+#whActivity .whReturn3 .returnLook3 {
+ position:absolute;z-index:3;cursor:pointer;transform:translate(-50%,-50%);color:#f9f0ca;
+ display:grid;place-content:center;width:52px;height:52px;background:none;border:0;padding:0;
+ clip-path:none;box-shadow:none;filter:drop-shadow(0 2px 3px #0d1624) drop-shadow(0 0 6px #163149);
+}
+#whActivity .whReturn3 .returnLook3 svg {width:30px;height:30px}
+#whActivity .whReturn3 .returnLook3:is(:hover,:focus-visible) {color:#fff}
+#whActivity .whReturn3 .returnLook3:focus-visible {outline:2px dashed currentColor}
+#whActivity .whReturn3 [hidden]{display:none}
+.whReturn3 .returnStick3 {
+ position:absolute;z-index:3;width:91px;height:91px;border-radius:50%;display:grid;place-items:center;
+ transform:translate(-50%,-50%);border:1px solid #e9f8f4a3;background:#09202f29;pointer-events:none;
+}
+.returnStick3 i {width:24px;height:24px;border-radius:50%;background:#e0ecdfbf;box-shadow:0 1px 6px #0e192393}
+

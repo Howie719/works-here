@@ -1,0 +1,35 @@
+#salt #whDeck em{font:clamp(21px,2.4vw,38px)/1.12 Voice,serif;color:#e0c991;display:block;margin-top:6px;transform:rotate(-2deg)}
+#salt #whPin.speaker3 svg{color:#ffefbe;filter:drop-shadow(1px 2px 1px #082033) drop-shadow(0 0 5px #163e42);width:38px;height:38px;animation:talk3 .85s ease-out}
+@keyframes talk3{0%{scale:.8}45%{scale:1.16}100%{scale:1}}
+#salt #whPage.glance23 .handbar23 button.release23{background:none;border:0;box-shadow:none;color:#c9dcd2}
+#salt #whPage.glance23 .handbar23 button.release23:focus-visible{color:#ffdd97;text-decoration:underline}
+#salt #whPage.glance23 .handbar23 .choice32{padding-inline:10px;font-size:clamp(15px,1.45vw,18px);color:#f6e9c1}
+#salt #whPage.glance23 .handbar23 .choice32:hover{color:white;text-decoration:underline;text-underline-offset:6px}
+#salt #whPage .snapshot32{position:relative;flex:none;margin:auto;width:min(76vw,67dvh,510px);transform:rotate(-2deg);filter:drop-shadow(2px 7px 14px #001321aa)}
+#salt .snapshot32>svg{display:block;width:100%;height:auto;max-height:53dvh}
+#salt .sprig32{position:absolute;right:5%;bottom:1%;width:13%;height:38%;background:#a58b36;transform:rotate(22deg);clip-path:polygon(49% 100%,48% 62%,10% 43%,0 21%,9% 11%,33% 16%,42% 1%,69% 13%,84% 5%,100% 13%,91% 39%,55% 61%,53% 100%)}
+#salt .sprig32.fern{background:#668245;clip-path:polygon(45% 100%,43% 83%,12% 77%,0 65%,40% 72%,12% 57%,6% 44%,40% 55%,13% 30%,17% 20%,42% 39%,49% 0,60% 31%,84% 10%,79% 28%,57% 43%,90% 33%,81% 52%,57% 58%,100% 54%,95% 68%,54% 76%,50% 100%)}
+#salt #carryArt32{position:absolute;z-index:0;inset:0;pointer-events:none;overflow:hidden}
+#salt #carryArt32 .canopy32,#salt #carryArt32 .parcel32{position:absolute;display:block;pointer-events:none;transition:transform .32s cubic-bezier(.2,.78,.2,1)}
+#salt #carryArt32 .canopy32{inset:-1px 0 auto;width:100%;height:clamp(68px,17dvh,156px);transform:translateY(-105%)}
+#salt #carryArt32 .parcel32{right:-1.2vw;bottom:clamp(-51px,-3.2vw,-17px);width:clamp(92px,15.5vw,204px);transform:translateY(114%)}
+#salt.carrying32 #carryArt32 .parcel32,#salt.openShade32 #carryArt32 .canopy32{transform:none}
+#salt:not(.wet32) #carryArt32 .drops32,#salt.spy #carryArt32,#salt.holding #carryArt32{visibility:hidden}
+#salt #whPage.glance23:has(.carbon32){background:linear-gradient(0deg,#041926ed,transparent min(45dvh,290px))}
+#salt #whPage .carbon32{position:absolute;pointer-events:none;bottom:max(22dvh,123px);left:50%;width:min(58vw,43dvh,365px);aspect-ratio:525/308;transform:translateX(-56%) rotate(-6deg);filter:drop-shadow(-4px 9px 6px #121b2075)}
+#salt .carbon32 i{position:absolute;inset:0;background:#e0cfab;transform:rotate(-5deg) translate(-3%,4%)}
+#salt .carbon32 i:nth-child(even){background:radial-gradient(ellipse at 8% 94%,#436575 2%,#243951 40%,#1e3041 68%,#35485c);transform:rotate(-2deg) translate(-2%,1%)}
+#salt .carbon32 i:nth-child(3){transform:rotate(1deg)}
+#salt .carbon32 i:nth-child(4){transform:rotate(4deg) translate(2%,1%);opacity:.96}
+#salt .carbon32 i:last-child{background:none;transform:rotate(6deg) translate(4%,-4%)}
+#salt .carbon32 i:last-child svg{display:block;width:100%}
+#salt .carbon32.step1 i:last-child,#salt .carbon32.step2 i:last-child{transform:translate(-22%,-4%) rotate(-9deg);animation:peel32 .5s ease-out}
+#salt .carbon32.step2 i:last-child{animation:none}
+#salt #whPage .carbon32.step3{opacity:0;animation:pass32 .52s ease-out}
+@keyframes peel32{from{transform:rotate(6deg) translate(4%,-4%)}}
+@keyframes pass32{from{opacity:1;transform:translateX(-56%) rotate(-6deg)}to{opacity:0;transform:translate(3%,-25%) rotate(4deg) scale(.42)}}
+@media(max-height:510px){#salt #whPage .carbon32{width:34dvh;bottom:24dvh}#salt #whPage .snapshot32>svg{max-height:44dvh}}
+@media(prefers-reduced-motion:reduce){#salt #whPage .carbon32.step3{animation:none}}
+body.reduce #salt #whPage .carbon32.step3{animation:none}
+@media(prefers-reduced-motion:reduce){#salt #whPin.speaker3 svg,#salt #carryArt32 svg,#salt .carbon32 i{animation:none!important;transition:none!important}}
+body.reduce #salt #whPin.speaker3 svg,body.reduce #salt #carryArt32 svg,body.reduce #salt .carbon32 i{animation:none!important;transition:none!important}

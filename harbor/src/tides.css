@@ -1,0 +1,19 @@
+#whActivity .tideBench3{position:absolute;inset:0;overflow:hidden;isolation:isolate;background:#233440;color:#feeec6;user-select:none;touch-action:none}
+.tideBench3 canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none;outline:0}
+.tideBench3 button{margin:0;padding:0;min-width:44px;min-height:44px;width:48px;height:48px;background:none;border:0;box-shadow:none;display:grid;place-items:center;color:inherit;cursor:pointer;touch-action:manipulation;filter:drop-shadow(0 1px 2px #091426)}
+.tideBench3 .tideFeet3{display:flex;gap:clamp(0px,.8vw,12px);position:absolute;z-index:2;bottom:max(5px,env(safe-area-inset-bottom));left:max(2.3vw,env(safe-area-inset-left));right:max(2.3vw,env(safe-area-inset-right));align-items:center;pointer-events:none}
+.tideFeet3:before{position:absolute;content:"";inset:-35% -12% -120%;background:linear-gradient(0deg,#091925 36%,#08192aad 66%,transparent);z-index:-1}
+.tideFeet3 p{font:500 clamp(18px,2.4vw,25px)/1.12 Voice,WharfText,sans-serif;letter-spacing:.013em;text-align:center;flex:1;margin:0;padding:0 6vw 0 0;color:#fff1ce;text-shadow:0 1px 2px #081928,0 2px 5px #081928}
+.tideFeet3 button{pointer-events:auto}
+.tideBench3 button:focus-visible{outline:2px dashed #ffc472;outline-offset:-3px}
+.tideBench3 button:hover:not(:disabled){color:#ffd276}
+.tideBench3 button:disabled{opacity:.33;cursor:default}
+.tideFeet3 button[data-tin=wind]{border-radius:55% 45% 47% 51%;background:#eeca7b;color:#143745;transform:rotate(-4deg)}
+.tideFeet3 button[data-tin=wind]:hover{background:#ffe3a6;color:#1e3948}
+.tideFeet3 button[data-tin=wind]:disabled{visibility:hidden}
+.tideFeet3 button[data-tin=wind]:focus-visible{outline-color:#153747}
+@media(max-height:460px){.tideFeet3 button{height:44px;width:44px}.tideFeet3 button svg{width:26px}.tideFeet3 p{font-size:18px}#whActivity .tideBench3 .tideFeet3{bottom:0}}
+@media(max-width:550px){.tideFeet3 p{font-size:18px;padding-right:0}}
+#whActivity .tideBench3 button[data-tin=tilt]{position:absolute;top:8px;left:8px;width:64px;height:72px;background:none;filter:none;z-index:2;border-radius:46%;border:0;box-shadow:none}
+#whActivity .tideBench3 button[data-tin=tilt]:hover{background:#fff2cf16}
+@media(max-width:520px),(max-height:500px){#whActivity .tideBench3 button[data-tin=tilt]{width:52px;height:59px}}

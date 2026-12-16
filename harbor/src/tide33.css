@@ -1,0 +1,4 @@
+#salt #whPage .tideArt33{width:min(89vw,76dvh,628px);height:auto;max-height:51dvh;margin:auto;flex:none;filter:drop-shadow(0 8px 12px #02172485)}
+#salt #whPage.glance23:has(.tideArt33){background:linear-gradient(0deg,#041420ef,transparent 73%),radial-gradient(ellipse,#132d35e6,#0d1d2c21)}
+#salt #whPage .tideArt33+.handbar23 button.choice32{min-height:44px;padding:4px 7px;font-size:clamp(14px,1.5vw,17px)}
+@media(max-height:480px){#salt #whPage .tideArt33{max-height:42dvh}#salt #whPage .tideArt33+.handbar23{padding-bottom:2px}}

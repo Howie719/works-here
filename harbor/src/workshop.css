@@ -1,0 +1,183 @@
+/* A moment at the counter. Objects carry the verbs, the speaker owns the
+   lower left, and a cost is always visible before anyone commits time. */
+#harbor canvas{filter:saturate(.72) hue-rotate(4deg) brightness(.91)}
+#harbor:after{background:radial-gradient(ellipse 48% 24% at 0 0,#041220bb,transparent),radial-gradient(ellipse 35% 19% at 100% 0,#041220b0,transparent)}
+body:not(.folded)[data-mode=solo] #harbor:before,#harbor.near:before{
+ background:linear-gradient(0deg,#05121de8,transparent 24%),radial-gradient(ellipse 52% 26% at 100% 95%,#061624cd,transparent),radial-gradient(ellipse 50% 24% at 12% 100%,#03121cbd,transparent)
+}
+body.walking #watch{gap:9px;align-items:center;min-height:44px;color:#ebf0e9;transform:none}
+#watch #mark{width:30px;transform:rotate(-5deg)}
+#watch #mark svg{color:#99c7bd}
+#watch[data-site="2"] #mark svg{color:#a7c7e5}
+#watch[data-site="3"] #mark svg{color:#c2b6d1}
+#watch .now{gap:10px}
+#watch time{font:500 clamp(20px,2.2vw,29px)/1 var(--mono);letter-spacing:-1px;color:inherit;font-variant-numeric:tabular-nums}
+#watch .hours{font:400 13px/1.05 var(--sans);gap:3px}
+#watch .hours .night{text-transform:uppercase;font:500 11px/1.05 var(--mono);color:#bdd8d2;letter-spacing:.7px}
+#watch .where{font:500 12px/1.2 var(--mono);color:#d3e8e3}
+body:not(.assist22):not(.guidePins) #watch:not(:focus-visible):not(:hover) .where{display:none}
+body.walking .wander button{background:none;clip-path:none;color:#d2e3df}
+body:not(.assist22):not(.guidePins) .wander button:not(:focus-visible) span{display:none}
+
+#desk .work.solo{
+ --chalk:#f3f1e8;--wash:#b6d7d5;--faint:#c5cfd4;--hazard:#ffad93;
+ gap:clamp(14px,4vw,72px);align-items:flex-end;color:var(--chalk);
+ text-shadow:0 2px 4px #02101e,0 0 12px #02101e
+}
+#desk .solo .speech{min-width:0;max-width:min(50vw,650px);filter:none;padding-bottom:4px}
+#desk .speech>div{gap:6px 17px;flex-wrap:wrap}
+#desk .speech h3{background:none;color:var(--wash);font:600 17px/1.1 var(--sans);text-transform:none;letter-spacing:.5px;transform:none;padding:0}
+#desk .speech h3:before{display:none}
+#desk .speech[data-voice="Ah Min"] h3{font:400 23px/1 var(--news);transform:rotate(-3deg);color:#c1e7dc}
+#desk .speech[data-voice="Mr Leung"] h3{font:400 21px/1 var(--head);letter-spacing:1.6px;color:#e1c6a5;transform:skewX(-5deg)}
+#desk .speech[data-voice="Mei"] h3{font:600 17px/1 var(--mono);letter-spacing:2px;color:#b2d4ec}
+#desk .speech[data-voice="Yan"] h3{font:700 17px/1 var(--sans);letter-spacing:.9px;color:#dfd7bb}
+#desk .speech[data-voice="Test run"] h3{font:500 13px/1 var(--mono);letter-spacing:1.6px;text-transform:uppercase}
+#desk .speech[data-voice="Test run"] p{font:400 clamp(17px,1.6vw,24px)/1.3 var(--sans)}
+#desk .speech p{font:400 clamp(22px,2vw,32px)/1.23 var(--news);letter-spacing:.1px;max-width:26em;margin:7px 0 0;text-wrap:pretty}
+#desk .speech .timeStrip{font:500 13px/1.25 var(--mono);color:var(--faint);white-space:nowrap;gap:7px;font-variant-numeric:tabular-nums}
+#desk .timeStrip.last{color:var(--hazard)}
+#desk .timeStrip b{font-weight:600}
+#desk .timeStrip i{font-style:normal;opacity:.65}
+#desk .options{position:relative;display:grid;align-items:end;gap:3px;justify-items:start;min-width:min(232px,32vw);max-width:min(41vw,420px);flex:none}
+#desk .options .hands{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%}
+#desk .options .hands:empty{display:none}
+#desk .hands :is(.carry22,i),#desk .options .move22 small{font:500 13px/1.23 var(--mono);color:var(--faint)}
+#desk .options button,#harbor .lens button,#desk .options .matchLine{
+ display:flex;position:relative;align-items:center;text-align:left;justify-content:flex-start;gap:13px;
+ background:none;color:inherit;margin:0;padding:5px 8px;min-height:46px;min-width:46px;
+ font:600 clamp(17px,1.42vw,22px)/1.18 var(--sans);text-transform:none;letter-spacing:.1px;
+ text-shadow:inherit;box-shadow:none;border:0;clip-path:none;border-radius:0;transform:none
+}
+#desk .options button svg,#harbor .lens button svg{flex:none;color:var(--wash,#b6d7d5);filter:drop-shadow(0 1px 2px #02101e)}
+#desk .options .hands button,#desk .options .undoCard{padding:0 6px;font:600 14px/1.15 var(--mono);letter-spacing:1px;color:var(--wash);gap:6px}
+#desk .options .hands .fine{justify-content:center;margin-left:auto}
+#desk .options .stub22 svg{transform:rotate(-6deg)}
+#desk .options .move22{width:100%}
+#desk .move22>span{display:grid;gap:3px}
+#desk .move22 .cost22{margin-left:auto;font:500 14px/1.2 var(--mono);color:var(--wash);white-space:nowrap}
+#desk .options .move22.risk :is(small,.cost22,svg){color:var(--hazard)}
+#desk .options .move22.risk small:before{content:'! ';font-weight:700}
+#desk .options .matchLine{color:var(--faint);font:500 14px/1.15 var(--mono);gap:12px}
+#desk .options .matchLine b{font:600 14px/1 var(--mono);color:var(--wash);border:0;padding:0}
+#desk .options .matchLine:has(:focus-visible){outline:0}
+#desk .options .move22.tool22{justify-content:center;min-width:60px;min-height:60px;width:auto}
+#desk .options .move22.tool22 svg{width:32px;height:32px;color:#e3efea}
+body:not(.assist22):not(.guidePins) #desk .options:has(.tool22){display:flex;min-width:0;gap:12px}
+body:not(.assist22):not(.guidePins) #desk .tool22:not(:focus-visible)>span,
+body:not(.assist22):not(.guidePins) #desk .hands .carry22,
+body:not(.assist22):not(.guidePins) #desk .hands button:not(:focus-visible) i,
+body:not(.assist22):not(.guidePins) #desk .move22:not(.decision):not(:focus-visible) small{display:none}
+#desk .options button:is(:hover,:focus-visible),#harbor .lens button:is(:hover,:focus-visible){color:#fff4cd}
+#desk .options button:is(:hover,:focus-visible) svg,#harbor .lens button:is(:hover,:focus-visible) svg{color:currentColor;transform:rotate(-7deg) scale(1.12)}
+#desk .options button:active svg{transform:translateY(2px)}
+#desk .options button:focus-visible,#harbor .lens button:focus-visible{outline:2px solid transparent;outline-offset:1px}
+#desk .options button:focus-visible:after,#harbor .lens button:focus-visible:after{position:absolute;content:"";height:4px;bottom:0;left:4px;right:4px;background:#d3f9eb;clip-path:polygon(0 25%,55% 0,53% 27%,100% 12%,98% 75%,1% 100%);filter:drop-shadow(0 1px 1px #091927)}
+#desk .fieldLink{font-size:15px}
+.oldActions .sectionHead{margin-top:0}
+.oldActions .customer img{object-fit:contain}
+#notice{pointer-events:none}
+
+/* Small in-world verbs. Never cover the object with a badge or caption.
+   Match slips retain their full drag area, including the raised corner. */
+#harbor .pins button:not(.paperPin){width:44px;height:44px;margin:-2px;color:#ecf6ea;filter:drop-shadow(0 2px 2px #020e18) drop-shadow(0 0 5px #020e18)}
+#harbor .pins button:not(.paperPin) svg{width:23px;height:23px;transform:none;opacity:.82}
+#harbor .pins button:is(.keyPoint,.sidePoint,:hover,:focus-visible) svg{opacity:1;transform:scale(1.1)}
+#harbor .pins button:not(.paperPin) span{font:500 13px/1.15 var(--mono);transform:none;background:none;clip-path:none;opacity:0;bottom:40px;left:0;max-width:42vw;white-space:normal;padding:2px;width:max-content;text-align:left}
+#harbor .pins button.leftward span{left:auto;right:0;text-align:right}
+body:is(.guidePins,.assist22) #harbor .pins button span,#harbor .pins button:focus-visible span{opacity:1}
+body:not(.assist22):not(.guidePins):not(.folded) #harbor .pins button:not(.keyPoint,.sidePoint,.paperPin,:focus-visible,:hover) svg{opacity:0}
+#harbor .pins button.atRisk svg{color:#ffb89b}
+#harbor .pins button.paperPin{width:clamp(62px,25vw,36vh);height:clamp(76px,36vw,51vh);border-radius:7px;display:block;margin-left:20px;margin-top:20px;translate:-50% -50%;filter:none}
+#harbor .paperPin span{display:none}
+#harbor .pins .paperPin i{position:absolute;top:calc(100% + 2px);left:50%;width:23px;height:23px;transform:translateX(-50%);color:#e2eee4;filter:drop-shadow(1px 1px 2px #061629)}
+#harbor .pins .paperPin i svg{display:block;width:100%;height:100%;opacity:1}
+#harbor .pins .paperPin:is(:hover,:focus-visible,.chosen) i{color:#acfff1}
+#harbor .pins .paperPin:focus-visible{outline:3px solid #b6f9ee;outline-offset:3px}
+#harbor .lens{background:none;box-shadow:none;color:#ecf0e7;align-items:center;justify-content:center;gap:12px;transform:translateX(-50%);text-shadow:0 1px 4px #04121e}
+#harbor .lens b{color:#bddfd9}
+#harbor .lens>div{padding:5px;font:500 14px/1.25 var(--sans)}
+#harbor .lens button{gap:9px;justify-content:center;font-size:17px}
+#harbor .lens button svg{height:27px;width:27px}
+body:not(.assist22):not(.guidePins) #harbor .lens>div,
+body:not(.assist22):not(.guidePins) #harbor .lens button:not(:focus-visible) span:not(.commit22){display:none}
+
+@media(max-width:760px),(orientation:portrait){
+ #desk .work.solo{display:block}
+ #desk .solo .speech{max-width:100%;padding-bottom:5px}
+ #desk .speech p{font-size:clamp(20px,5.4vw,25px);margin:5px 0 0}
+ #desk .speech>div{gap:4px 11px}
+ #desk .speech .timeStrip{font-size:12px}
+ #desk .options{width:calc(100% - 52px);max-width:395px;gap:0;min-width:0}
+ #desk .options .move22{gap:9px;font-size:17px;padding:5px 3px}
+ #desk .options .move22 small,#desk .hands :is(.carry22,i){font-size:12px}
+ #desk .options .move22.tool22{min-height:50px;min-width:52px}
+ #desk .options .move22.tool22 svg{height:27px;width:27px}
+ #desk .options .cost22{font-size:12px}
+ #watch .hours span{display:none}
+ #watch .hours .night{font-size:11px}
+ #watch .where{position:absolute;left:0;top:100%;max-width:90vw;width:max-content;flex-wrap:wrap;font-size:11px}
+ #watch .now{gap:6px}
+ #watch #mark{display:none}
+ body:not(.folded)[data-mode=solo] #harbor:before{background:linear-gradient(0deg,#031320f5, #041422d7 16%,transparent 47%)}
+ body.walking:not(.onCoast,.folded) #notice:not(:empty){top:79px;bottom:auto;left:auto;right:var(--edge);transform:none;width:max-content;max-width:46vw;font-size:12px;text-align:right;padding:3px 0}
+}
+@media(max-height:565px) and (orientation:landscape){
+ #desk .work.solo{display:flex;gap:12px}
+ #desk .solo .speech{max-width:46vw}
+ #desk .speech p{font-size:19px;margin:5px 0 0}
+ #desk .speech[data-voice="Test run"] p{font-size:16px}
+ #desk .options{width:auto;max-width:41vw;gap:0}
+ #desk .options .move22{gap:9px;font-size:16px;padding:3px;min-height:44px}
+ #desk .options .move22 small,#desk .hands :is(.carry22,i){font-size:11px}
+ #desk .options .move22 .cost22{font-size:12px}
+ #desk .options .hands button{min-height:44px}
+ body:not(.folded)[data-mode=solo] #harbor:before{background:linear-gradient(0deg,#031320f5, #041422c2 18%,transparent 47%)}
+ body.walking:not(.onCoast,.folded) #notice:not(:empty){top:64px}
+}
+#dialog .latchTags label{position:relative;align-items:center;background:transparent;padding:12px 8px;gap:12px}
+#dialog .latchTags input{position:absolute;inset:0;margin:0;cursor:pointer;z-index:1;opacity:0;width:100%;height:100%}
+#dialog .latchTags label:has(:checked){background:#fff6da;box-shadow:inset 5px 0 var(--red);border-color:var(--red)}
+#dialog .latchTags label:has(:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
+#dialog .latchTags .latch{display:grid;min-width:78px;gap:4px;background:#214d4f;color:var(--milk);padding:10px 6px;clip-path:var(--cut);transform:rotate(-3deg);text-align:center}
+#dialog .latchTags label:has(:checked) .latch{background:#c33315}
+#dialog .latchTags .latch b{font:400 24px/1 var(--head)}
+#dialog .latchTags .latch i{font:600 14px var(--mono);border-top:1px dashed #fff4d499;padding-top:3px}
+#dialog .latchTags p{margin:4px 0 0;font:400 15px/1.25 var(--sans)}
+#dialog .latchTags strong{font:400 25px/1.12 var(--news)}
+@media(max-width:400px){#dialog .latchTags .latch{min-width:61px}#dialog .latchTags label{gap:8px}#dialog .latchTags strong{font-size:22px}#dialog .latchTags p{font-size:14px}}
+
+/* A single folded duplicate, seen only when closing a shift. No borders
+   between entries. The nick in the receipt is the same cut as on the desk. */
+#main #desk:is(:has(.review),:has(.finish)){
+ --paper:#e1e5d9;--ink:#173541;--ed:#265958;
+ background:linear-gradient(96deg,#4c626a1b,transparent 12%,#5c73800a 55%,#b2c1bd33 84%,#f2f2ec56 88%,transparent 90%),linear-gradient(183deg,transparent 36%,#b2bbb645 38%,#fbfff93b 38.3%, transparent 43%),var(--paper);
+ border:0;box-shadow:none;color:var(--ink);transform:rotate(-.6deg);transform-origin:80% 50%;
+ clip-path:polygon(.3% 0,100% 0,99.4% 22%,100% 58%,99.4% 85%,100% 99.4%,83% 99.6%,82.6% 99%,82% 99.7%,0 100%,.6% 79%,0 63%,.5% 32%)
+}
+#main #desk :is(.review,.finish) :is(.carbonTop,.replyInk,.sectionHead,.report li,.closedReport p,.lastWords,.customer){border:0}
+#main #desk .carbonTop{padding-bottom:0}
+#main #desk .carbonTop small,#main #desk .replyInk b,#main #desk .lastWords b{font:600 12px/1.2 var(--mono);color:#406260;text-transform:uppercase;letter-spacing:.9px}
+#main #desk .carbonTop h2{font-size:28px}
+#main #desk .carbonTop .traceInk{background:none;transform:rotate(-5deg);min-height:44px;color:var(--ed);font:600 18px/1 var(--mono);border:none;box-shadow:none}
+#main #desk .carbonTop .traceInk svg{display:block}
+#main #desk .review .report li span{font:500 14px/1.3 var(--mono)}
+#main #desk .review .report li+li{padding-top:4px;margin-top:3px}
+#main #desk .replyInk,#main #desk .lastWords{display:block;margin:14px 0}
+#main #desk .replyInk p,#main #desk .lastWords p{font:400 21px/1.18 var(--news);transform:rotate(-1deg);margin:6px 0}
+#main #desk .finish .sectionHead{padding-bottom:0}
+#main #desk :is(.finish,.review) .closedReport p{padding:0;margin:10px 0;font:400 16px/1.35 var(--sans)}
+#main #desk :is(.finish,.review) .closedReport p:last-child{font:400 21px/1.2 var(--news)}
+#main #desk :is(.finish,.review) :is(.primary,.secondary,.quiet){
+ font:600 16px/1.25 var(--sans);color:#1d5656;letter-spacing:.2px;text-transform:none;
+ background:none;padding:7px 6px 7px 0;border:0;clip-path:none;box-shadow:none;min-height:44px
+}
+#main #desk :is(.finish,.review) .primary{font-weight:700;font-size:19px;justify-content:flex-start}
+#main #desk :is(.finish,.review) button:is(:hover,:focus-visible){color:#092829;text-decoration:underline;text-underline-offset:4px}
+#main #desk :is(.finish,.review) button:focus-visible{outline-color:#1d5656}
+@media(max-width:465px),(max-height:565px){
+ #main #desk .review .report li span{font-size:12px}
+ #main #desk :is(.finish,.review) :is(.secondary,.quiet){font-size:14px}
+ #main #desk :is(.finish,.review) .primary{font-size:17px}
+ #main #desk :is(.finish,.review) .closedReport p{font-size:15px}
+}

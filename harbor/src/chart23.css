@@ -1,0 +1,25 @@
+#salt #whPage.whChart23{padding:0;overflow:hidden;user-select:none;background:radial-gradient(ellipse,#0c2128a6,#081524e6)}
+#salt #whPage.whChart23 .whLeaf{display:block;width:100%;height:100%;margin:0;padding:0;filter:none}
+#salt #whPage.whChart23 .whLeaf:before,#salt #whPage.whChart23 .whLeaf header :is(small,h2){display:none}
+#salt #whPage.whChart23 .whLeaf button{padding:7px;color:#f9f5dc;line-height:1;align-items:center;text-decoration:none;justify-content:center;min-height:44px;min-width:44px;filter:drop-shadow(0 1px 3px #062132);background:none;border:0}
+#salt #whPage.whChart23 .whLeaf button:is(:hover,:focus-visible){color:#ffd284;outline-offset:-2px}
+#salt #whPage.whChart23 button.whClose{color:white;font:35px Voice;top:max(env(safe-area-inset-top),4px);right:max(env(safe-area-inset-right),9px);filter:drop-shadow(0 1px 2px #0d2731) drop-shadow(0 0 3px #0d2731)}
+#salt .chartTools23{display:flex;align-items:center;justify-content:center;gap:7px;position:absolute;inset:auto 0 max(4px,env(safe-area-inset-bottom));height:44px}
+#salt .chartTools23 span{display:none}
+body.assist22 #salt .chartTools23 span{display:block;font:18px Voice;color:white}
+#salt .chartWindow23{position:absolute;inset:max(13px,2vh) 3vw calc(50px + env(safe-area-inset-bottom));touch-action:none;overflow:hidden;outline-offset:-2px}
+#salt .chartWindow23:focus-visible{outline:1px dashed #f2e9cb99}
+#salt .chartWindow23:active{cursor:grabbing!important}
+#salt .chartSheet23{position:absolute;clip-path:polygon(.1% .3%,15% 0%,33.2% .6%,46% .1%,66.6% .45%,87% 0%,99.8% .36%,99.6% 17%,100% 49.7%,99.72% 54%,99.94% 73%,99.85% 99.65%,85% 99.9%,66.6% 99.5%,52% 99.94%,33% 99.51%,16% 99.98%,.25% 99.5%,0 86%,.33% 51%,0 44%,.17% 7%);background:#f2e9cb;pointer-events:none}
+#salt .chartSheet23>svg{display:block;width:100%;height:auto}
+#salt .chartSheet23:after,#salt .chartSheet23:before{content:'';position:absolute;inset:0;pointer-events:none}
+#salt .chartSheet23:before{background:var(--surveyFibres);opacity:.22;mix-blend-mode:soft-light}
+#salt .chartSheet23:after{background:linear-gradient(90deg,#80603219,transparent 27%,#142b3842 33.15%,#f4f2d662 33.35%,transparent 37%,transparent 63%,#f9f4d541 66.3%,#1628353d 66.72%,transparent 72%,#fff2bc0c),linear-gradient(180deg,transparent 43%,#16273826 49.9%,#fcf5d643 50.12%,transparent 53%),radial-gradient(ellipse,#ffffff00 69%,#41281722);box-shadow:inset 0 0 16px #75402140}
+@media(max-aspect-ratio:1/1),(max-height:480px){
+ #salt .chartWindow23{inset:max(4px,env(safe-area-inset-top)) 1vw calc(49px + env(safe-area-inset-bottom))}
+ body.assist22 #salt .chartTools23 span{font-size:14px;line-height:1}
+ #salt .chartTools23{gap:0}
+}
+#salt #whPage.whChart23 .whLeaf button:focus-visible{outline:none;box-shadow:none}
+#salt #whPage.whChart23 .whLeaf button:focus-visible:after{content:'';position:absolute;bottom:3px;left:25%;right:25%;height:3px;background:#ffc674;clip-path:polygon(0 10%,82% 0,100% 34%,97% 85%,36% 92%,0 100%)}
+#salt #whPage.whChart23 .chartTools23 button{position:relative}

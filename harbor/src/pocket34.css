@@ -1,0 +1,113 @@
+/* A stitched cover, two sleeves, one pad. No loose floating menu panels. */
+#salt #whTown svg{width:21px;height:21px}
+#salt #whTown{align-items:center;display:inline-flex}
+#salt.boarding #whTown,#salt.holding #whTown,#salt.spy #whTown{display:none}
+#salt #whPage.wallet34{padding:12px;align-items:safe center;overflow:auto}
+#salt #whPage.wallet34 .whLeaf{
+ display:grid;grid-template-columns:46% 54%;grid-template-rows:auto 1fr;position:relative;box-sizing:border-box;
+ width:min(679px,100%);max-width:100%;padding:18px 22px 22px 17px;color:#173d40;
+ background:repeating-linear-gradient(107deg,#1f575716 0 2px,#b3bc8f0a 2px 3px),
+ linear-gradient(92deg,#255051,#32605c 41%,#163335 45.4%,#11292e 46%,#3b6562 49%,#244847 93%);
+ border:2px solid #132f32;border-radius:19px 16px 17px 23px;
+ box-shadow:0 4px 0 #182d2d,0 5px 0 #84733d,0 11px 3px #07141996,inset 1px 2px 3px #abc3aa96,inset -2px -3px 2px #0b2434;
+ filter:drop-shadow(1px 15px 16px #06171daf)
+}
+#salt #whPage.wallet34 .whLeaf:before{clip-path:none;transform:none;background:none;inset:8px;border:1.5px dashed #d6ba78a6;border-radius:13px;pointer-events:none}
+#salt #whPage.wallet34 .whLeaf:after{
+ content:'';z-index:-1;transform:rotate(.4deg);inset:16px 19px 19px 46.8%;clip-path:none;width:auto;height:auto;
+ background:repeating-linear-gradient(7deg,#6a221008 0 1px,transparent 1px 4px),linear-gradient(92deg,#c19c65,#f6dfaa 5%,#f8e6be 22%,#ffe9b7 95%,#edd39e);
+ box-shadow:1px 2px #a78a60,3px 4px #f5d8a2,3px 5px #856c49,3px 7px #e5c793,5px 9px 4px #0c222499
+}
+#salt #whPage.wallet34 header{grid-area:1/2;padding:19px 28px 5px}
+#salt #whPage.wallet34 header small{display:none}
+#salt #whPage.wallet34 h2{font:43px/1.1 Pier;margin:0;color:#21484a}
+#salt #whPage.wallet34 .whClose{right:24px;top:23px;align-items:center;color:#854431;font:30px/1 WharfText}
+#salt #whPage:is(.wallet34,.times34) .whLeaf button:before{display:none}
+#salt #whPage.wallet34 .leaf34{grid-area:2/2;align-self:start;padding:5px 24px 19px 30px}
+#salt #whPage.wallet34 .leaf34 :is(button,label){
+ width:100%;display:flex;justify-content:space-between;align-items:center;min-height:45px;margin:0;padding:2px 6px;gap:4px;flex-wrap:nowrap;
+ border-bottom:1px solid #49645547;color:#1c4748;text-decoration:none;font:600 17px/1.25 WharfText
+}
+#salt #whPage.wallet34 .leaf34 label{font-size:15px}
+#salt #whPage.wallet34 .leaf34 input[type=range]{width:40%;min-width:60px}
+#salt #whPage.wallet34 .leaf34 kbd{font:500 14px WharfMono;color:#48615b}
+#salt #whPage.wallet34 .leaf34 button[data-salt=reset34]{color:#92432b;font-size:15px;border:none;margin-top:8px}
+#salt #whPage.wallet34 .leaf34 button:is(:hover,:focus-visible){background:#bb702a21;color:#8c3c23}
+#salt #whPage.wallet34 .sleeve34{grid-area:1/1/3;display:flex;position:relative;flex-direction:column;justify-content:space-evenly;margin:15px 25px 13px 10px;gap:23px}
+.ticket34{position:relative;color:#21434a;background:linear-gradient(95deg,#e5bc76,#ffdda2 36%,#f3cc88);box-shadow:2px 5px 4px #0f2929aa;transform:rotate(-3deg);margin:0 6px;text-align:center;outline:1.5px solid #933f2c9c;outline-offset:-6px;padding:14px 9px}
+.ticket34 strong{display:block;font:26px/1 Pier;letter-spacing:.075em;text-transform:uppercase}
+.ticket34 .ferry34{display:block;margin:-3px auto 3px;width:96%;height:auto}
+.ticket34 div{border-top:1px dashed #85412796;padding:10px 1px 0;display:flex;justify-content:space-evenly;align-items:center;font:600 14px/1 WharfText}
+.ticket34 div svg{width:21px;height:21px}
+.ticket34 div b{font:600 13px/1 WharfMono}
+#salt #whPage.wallet34 .folds34{display:flex;align-items:flex-end;justify-content:space-around;position:relative;padding:0 3px 22px}
+.folds34:after{content:'';pointer-events:none;position:absolute;bottom:-3px;left:-8px;right:-9px;height:29px;border-top:2px solid #65877a;border-radius:5px 5px 11px 11px;background:linear-gradient(177deg,#2c5b57,#173d41);box-shadow:0 3px 2px #051c20a6,0 -2px 4px #12292873;outline:1px dashed #c3ae6c;outline-offset:-5px}
+#salt #whPage.wallet34 .folds34 button{display:block;background:#ffebbe;width:51%;padding:6px 6px 11px;box-shadow:1px 3px 5px #112f31;transform:rotate(-6deg);text-align:center;font:23px/1.2 Voice}
+#salt #whPage.wallet34 .folds34 button+button{transform:rotate(5deg)}
+#salt #whPage.wallet34 .folds34 button:is(:focus-visible,:hover){translate:0 -6px;z-index:1}
+#salt #whPage.wallet34 .folds34 svg{display:block;width:100%;height:auto;margin-bottom:5px!important}
+#salt #whPage.times34 .whLeaf{width:min(426px,100%);padding:25px 31px 33px}
+#salt #whPage.times34 h2{font:37px Pier;margin:6px 0 10px}
+#salt #whPage.times34 .waitHours34 button{display:grid;align-items:center;grid-template-columns:1fr 1fr 32px 19%;width:100%;padding:0 6px;gap:6px;min-height:44px;border-bottom:1px solid #775b324d;font:500 15px WharfText}
+.waitHours34 b{font:600 19px WharfMono}
+.waitHours34 small{font:500 14px WharfText;color:#813f29}
+.waitHours34 svg{width:23px;height:23px}
+#whStill34{width:min(348px,90vw);border:0;color:#183f44;padding:0;background:linear-gradient(93deg,#e3be81,#fde4ad 15%,#f6deb0 93%,#edc793);box-shadow:0 18px 40px #04131996,0 3px 0 #a37a46;outline:1px solid #995d35;outline-offset:-8px;border-radius:3px;animation:none}
+#whStill34::backdrop{background:#06182296;backdrop-filter:blur(3px)}
+#whStill34 form{margin:0;padding:24px 28px;text-align:center}
+.stillStamp34{display:flex;justify-content:space-between;border-bottom:1px dashed #a55131;padding-bottom:13px;font:600 14px WharfMono;text-transform:uppercase;letter-spacing:.09em;color:#844125}
+#whStill34 h2{font:clamp(36px,6vw,50px)/1.06 Pier;margin:22px 0 24px}
+#whStill34 button{display:flex;align-items:center;justify-content:center;width:100%;font:600 17px WharfText;min-height:45px;border:0;background:transparent;color:#844328;box-shadow:none;margin:6px 0 0;cursor:pointer;padding:5px}
+#whStill34 button[data-still=back]{background:#1f4c4d;color:#ffe8b2;border-radius:3px}
+#whStill34 button:is(:focus-visible,:hover){outline:2px dashed #914026;outline-offset:2px}
+@media(max-width:605px){
+ #salt #whPage.wallet34 .whLeaf{grid-template-columns:1fr;grid-template-rows:auto auto auto;padding:14px 17px 18px;max-width:390px}
+ #salt #whPage.wallet34 .whLeaf:after{inset:125px 15px 16px}
+ #salt #whPage.wallet34 .sleeve34{grid-area:1/1;height:109px;display:flex;flex-direction:row;align-items:center;margin:0 4px;gap:8px}
+ #salt #whPage.wallet34 .ticket34{width:45%;padding:9px 3px;margin:0}
+ #salt #whPage.wallet34 .ticket34 div{padding-top:4px}
+ #salt #whPage.wallet34 .ticket34 div b{font-size:11px}
+ #salt #whPage.wallet34 .ticket34 div span{display:none}
+ #salt #whPage.wallet34 .ticket34 div svg{width:16px;height:16px}
+ #salt #whPage.wallet34 .ticket34 strong{font-size:16px}
+ #salt #whPage.wallet34 .ferry34{width:auto;height:39px;margin:0 auto}
+ #salt #whPage.wallet34 .folds34{width:54%;padding:0 3px 14px}
+ #salt #whPage.wallet34 .folds34 button{padding:4px 4px 6px;font-size:18px}
+ #salt #whPage.wallet34 .folds34:after{height:17px;left:0;right:0}
+ #salt #whPage.wallet34 header{grid-area:2/1;padding:14px 19px 0}
+ #salt #whPage.wallet34 .whClose{top:130px;right:20px}
+ #salt #whPage.wallet34 h2{font-size:34px}
+ #salt #whPage.wallet34 .leaf34{grid-area:3/1;padding:4px 16px 9px}
+ #salt #whPage.wallet34 .leaf34 :is(button,label){min-height:43px;font-size:15px}
+ #salt #whPage.times34 .whLeaf{padding:23px}
+}
+@media(max-height:510px) and (min-width:606px){
+ #salt #whPage.wallet34 .whLeaf{width:min(837px,100%);grid-template-columns:32% 68%}
+ #salt #whPage.wallet34 .whLeaf:after{left:33.5%}
+ #salt #whPage.wallet34 h2{font-size:34px}
+ #salt #whPage.wallet34 header{padding:12px 22px 0}
+ #salt #whPage.wallet34 .leaf34,.waitHours34{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;padding-bottom:8px}
+ #salt #whPage.wallet34 .leaf34 :is(button,label){font-size:15px;min-height:45px}
+ #salt #whPage.wallet34 .leaf34 button[data-salt=reset34]{margin-top:0}
+ #salt #whPage.wallet34 .sleeve34{margin:3px 14px 0 1px;gap:11px}
+ #salt #whPage.wallet34 .ticket34{padding:10px 6px}
+ #salt #whPage.wallet34 .ticket34 strong{font-size:18px}
+ #salt #whPage.wallet34 .ticket34 div{font-size:12px;padding-top:4px}
+ #salt #whPage.wallet34 .ticket34 div span{display:none}
+ #salt #whPage.wallet34 .ferry34{height:52px}
+ #salt #whPage.wallet34 .folds34 button{font-size:17px;padding:4px 4px 7px}
+ #salt #whPage.times34 .whLeaf{width:min(700px,100%);padding:15px 29px 20px}
+ #salt #whPage.times34 h2{font-size:28px}
+}
+@media(max-width:605px) and (max-height:600px){
+ #salt #whPage.wallet34 .leaf34 :is(button,label){min-height:41px}
+}
+#salt #whPage.wallet34 .ticket34 strong.long34{font-size:21px;letter-spacing:.025em}
+#salt #whPage.wallet34 button.whClose:focus-visible{outline:2px dashed #8a4923;outline-offset:-5px;text-decoration:none}
+@media(max-width:605px),(max-height:510px){
+ #salt #whPage.wallet34 .ticket34 strong.long34{font-size:15px}
+}
+@media(max-width:605px) and (max-height:600px){
+ #salt #whPage.times34 .waitHours34 button{min-height:42px}
+ #salt #whPage.times34 .whLeaf{padding-block:20px}
+}
